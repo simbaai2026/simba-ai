@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIMBA AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #ff7900;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 27px;
+  font-weight: bold;
+}
+.sub {
+  text-align: center;
+  padding: 15px;
+  color: #ddd;
+}
+#chat {
+  height: 65vh;
+  overflow-y: auto;
+  padding: 15px;
+}
+.msg {
+  padding: 13px;
+  margin: 10px 0;
+  border-radius: 12px;
+  background: #333;
+  line-height: 1.5;
+  text-align: left;
+}
+.user {
+  background: #754000;
+}
+.bot {
+  background: #292929;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+}
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #777;
+  background: #333;
+  color: white;
+  font-size: 16px;
+}
+button {
+  background: #ff7900;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🦁 SIMBA AI</header>
+
+<div class="sub">
+Karibu kwenye AI yangu!
+</div>
+
+<div id="chat">
+  <div class="msg bot">
+    SIMBA AI: Karibu! Niulize swali lolote.
+  </div>
+</div>
+
+<div class="controls">
+  <input id="message"
+  placeholder="Andika swali lako...">
+  <button onclick="send()">Tuma</button>
+</div>
+
+<script>
+function send() {
+  let input = document.getElementById("message");
+  let chat = document.getElementById("chat");
+  let q = input.value.trim();
+
+  if (!q) return;
+
+  let user = document.createElement("div");
+  user.className = "msg user";
+  user.textContent = "Wewe: " + q;
+  chat.appendChild(user);
+
+  let bot = document.createElement("div");
+  bot.className = "msg bot";
+  let ujumbe = q.toLowerCase();
+let jibu = "";
+
+if (ujumbe.includes("habari") || ujumbe.includes("mambo")) {
+  jibu = "Nzuri sana! Karibu SIMBA AI.";
+}
+else if (ujumbe.includes("jina lako")) {
+  jibu = "Mimi ni SIMBA AI, msaidizi wako wa kidijitali.";
+}
+else if (ujumbe.includes("simba")) {
+  jibu = "Simba SC ni timu yenye mashabiki wengi Tanzania!";
+}
+else if (ujumbe.includes("messi")) {
+  jibu = "Lionel Messi ni mmoja wa wachezaji wakubwa wa soka.";
+}
+else if (ujumbe === "hello" || ujumbe === "hi") {
+  jibu = "Hello! Welcome to SIMBA AI.";
+}
+else if (ujumbe.includes("yanga")) {
+  jibu = "Yanga SC ni moja ya timu kubwa za Tanzania!";
+}
+else if (ujumbe.includes("liverpool")) {
+  jibu = "Liverpool ni klabu maarufu ya England.";
+}
+else if (ujumbe.includes("ronaldo")) {
+  jibu = "Cristiano Ronaldo ni nyota mkubwa wa soka duniani.";
+}
+else if (ujumbe.includes("messi")) {
+  jibu = "Lionel Messi ni bingwa wa dunia na mmoja wa mafundi wa soka.";
+}
+else if (ujumbe.includes("mpira")) {
+  jibu = "Mpira wa miguu ni mchezo unaopendwa duniani kote!";
+}
+  else if (ujumbe.includes("man u") || ujumbe.includes("man united")) {
+    jibu = "Manchester United ni klabu maarufu ya England.";
+}
+else if (ujumbe.includes("simu")) {
+    jibu = "Simu hutumika kupiga na kupokea simu, kutuma ujumbe na kutumia intaneti.";
+}
+else if (ujumbe.includes("sayansi")) {
+    jibu = "Sayansi huchunguza ulimwengu na mazingira.";
+}
+else if (ujumbe.includes("historia")) {
+    jibu = "Historia huchunguza matukio yaliyotokea zamani.";
+}
+else if (ujumbe.includes("teknolojia")) {
+    jibu = "Teknolojia hutumia maarifa kuboresha maisha.";
+}
+else if (ujumbe.includes("hisabati")) {
+    jibu = "Hisabati inahusu namba na mahesabu.";
+}
+else if (ujumbe.includes("cpu")) {
+    jibu = "CPU ni ubongo wa kompyuta au simu. CPU is the brain of a computer or phone.";
+}
+else if (ujumbe.includes("ai")) {
+    jibu = "AI ni akili bandia inayoweza kusaidia kujibu maswali. AI means Artificial Intelligence.";
+}
+else if (ujumbe.includes("computer")) {
+    jibu = "Kompyuta ni kifaa cha kuchakata taarifa. A computer processes information.";
+}
+else if (ujumbe.includes("internet")) {
+    jibu = "Internet ni mtandao unaounganisha vifaa duniani. The internet connects devices worldwide.";
+} else if (ujumbe.includes("samsung")|| ujumbe.includes("simu")) {
+    jibu = "Samsung ni kampuni inayotengeneza simu na vifaa vya kielektroniki. Simu hutumika kupiga simu, kutuma ujumbe na kutumia intaneti.";
+
+}else {
+    jibu = "Nimepokea swali lako. Niulize tena kwa namna nyingine.";
+}
+
+bot.textContent = "SIMBA AI: " + jibu;
+  chat.appendChild(bot);
+  chat.scrollTop = chat.scrollHeight;
+}
+</script>
+
+</body>
+</html>
