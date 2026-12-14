@@ -155,7 +155,7 @@ else if (ujumbe.includes("historia")) {
     jibu = "Historia huchunguza matukio yaliyotokea zamani.";
 }
 else if (ujumbe.includes("teknolojia")) {
-    jibu = "Teknolojia hutumia maarifa kuboresha maisha.";
+    jibu = "Teknolojia ina faida nyingi: 1. Hurahisisha mawasiliano duniani. 2. Husaidia wanafunzi kupata elimu. 3. Hurahisisha kazi na biashara. 4. Husaidia madaktari kutibu wagonjwa. 5. Huchochea ubunifu na uvumbuzi. 6. Husaidia kupata taarifa kwa haraka. Kwa ujumla, teknolojia huboresha maisha ya watu.";
 }
 else if (ujumbe.includes("hisabati")) {
     jibu = "Hisabati inahusu namba na mahesabu.";
@@ -163,7 +163,7 @@ else if (ujumbe.includes("hisabati")) {
 else if (ujumbe.includes("cpu")) {
     jibu = "CPU ni ubongo wa kompyuta au simu. CPU is the brain of a computer or phone.";
 }
-else if (ujumbe.includes("ai")) {
+else if (ujumbe.includes("ai") && !ujumbe.includes("faida")) {
     jibu = "AI ni akili bandia inayoweza kusaidia kujibu maswali. AI means Artificial Intelligence.";
 }
 else if (ujumbe.includes("computer")) {
@@ -174,9 +174,79 @@ else if (ujumbe.includes("internet")) {
 } else if (ujumbe.includes("samsung")|| ujumbe.includes("simu")) {
     jibu = "Samsung ni kampuni inayotengeneza simu na vifaa vya kielektroniki. Simu hutumika kupiga simu, kutuma ujumbe na kutumia intaneti.";
 
-}else {
-    jibu = "Nimepokea swali lako. Niulize tena kwa namna nyingine.";
+
+} else if (ujumbe.includes("sayansi") || ujumbe.includes("science")) {
+    jibu = "Sayansi ni somo linalochunguza viumbe, vitu, mazingira na jinsi ulimwengu unavyofanya kazi. Science is the study of the natural world.";
+} else if (ujumbe.includes("elimu") || ujumbe.includes("education")) {
+    jibu = "Elimu ni mchakato wa kupata maarifa na ujuzi. Education helps people gain knowledge and skills.";
+} else if (ujumbe.includes("maji") || ujumbe.includes("water")) {
+    jibu = "Maji ni muhimu kwa maisha ya binadamu, wanyama na mimea. Water is essential for life.";
+} else if (ujumbe.includes("jua") || ujumbe.includes("sun")) {
+    jibu = "Jua ni nyota inayotoa mwanga na joto kwa Dunia. The Sun provides light and heat to Earth.";
+ } else if (ujumbe.includes("historia")){
+    jibu = "Historia ni somo linalochunguza matukio ya zamani ya binadamu.";
+
+} else if (ujumbe.includes("jiografia")) {
+    jibu = "Jiografia ni somo linalochunguza Dunia, mazingira na maeneo yake.";
+
+} else if (ujumbe.includes("kompyuta")) {
+    jibu = "Kompyuta ni kifaa cha kielektroniki kinachopokea, kuchakata na kuhifadhi taarifa.";
+
+} else if (ujumbe.includes("cpu")) {
+    jibu = "CPU ni kitengo kikuu cha uchakataji wa taarifa katika kompyuta. Hufanya kazi kama ubongo wa kompyuta.";
+
+} else if (ujumbe.includes("ram")) {
+    jibu = "RAM ni kumbukumbu ya muda inayotumiwa na simu au kompyuta wakati programu zinafanya kazi.";
+
+} else if (ujumbe.includes("internet") || ujumbe.includes("mtandao")) {
+    jibu = "Internet ni mtandao mkubwa unaounganisha vifaa duniani na kuruhusu kubadilishana taarifa.";
+
+} else if (ujumbe.includes("android")) {
+    jibu = "Android ni mfumo endeshi unaotumika kwenye simu na vifaa vingine vya kielektroniki.";
+
+} else if (ujumbe.includes("artificial intelligence") || ujumbe.includes("akili bandia")) {
+    jibu = "Artificial Intelligence ni teknolojia inayowezesha kompyuta kufanya kazi zinazohitaji akili, kama kuelewa lugha na kujibu maswali.";
+
+} else if (ujumbe.includes("samsung")) {
+    jibu = "Samsung ni kampuni ya Korea Kusini inayotengeneza simu, televisheni na vifaa vingine vya kielektroniki.";
+
+} else if (ujumbe.includes("processor")) {
+    jibu = "Processor ni sehemu inayochakata taarifa na kutekeleza maagizo ndani ya simu.";
+
+} else if (ujumbe.includes("kamera")) {
+    jibu = "Kamera ya simu hutumia lenzi na sensa kunasa mwanga na kuunda picha.";
+
+} else if (ujumbe.includes("betri")) {
+    jibu = "Betri huhifadhi nishati ya umeme inayotumiwa kuiendesha simu.";
+
+} else if (ujumbe.includes("mazoezi")) {
+    jibu = "Mazoezi husaidia kuimarisha mwili, kuongeza nguvu, kuboresha usingizi na afya ya moyo.";
+
+} else if (ujumbe.includes("maji")) {
+    jibu = "Maji husaidia mwili kufanya kazi vizuri, kudhibiti joto la mwili na kuzuia upungufu wa maji.";
 }
+else if (ujumbe.includes("matunda")) {
+    jibu = "Matunda yana vitamini na madini yanayosaidia afya ya mwili na kuimarisha kinga.";
+}
+else if (ujumbe.includes("kusoma")) {
+    jibu = "Kusoma huongeza maarifa, huboresha lugha na kukuza uwezo wa kufikiri.";
+}
+else if (ujumbe.includes("kulala")) {
+    jibu = "Kulala vya kutosha husaidia mwili kupumzika, ubongo kufanya kazi vizuri na kuongeza umakini.";
+}
+else if (ujumbe.includes("teknolojia")) {
+    jibu = "Teknolojia ina faida nyingi: 1. Huboresha mawasiliano. 2. Husaidia elimu. 3. Hurahisisha kazi. 4. Husaidia biashara. 5. Husaidia kupata taarifa haraka.";
+}else if (ujumbe.includes("faida")) {
+    jibu = "Unataka kujua faida ya kitu gani? Niambie jina lake nikueleze.";
+
+} else if (ujumbe.includes("ushauri")) {
+    jibu = "Ushauri wangu: jiwekee malengo, jifunze kila siku na usikate tamaa unapokutana na changamoto.";
+
+} else if (ujumbe.includes("kazi")) {
+    jibu = "Kazi hutusaidia kupata kipato, kujifunza ujuzi na kutimiza malengo yetu.";
+}    
+
+
 
 bot.textContent = "SIMBA AI: " + jibu;
   chat.appendChild(bot);
